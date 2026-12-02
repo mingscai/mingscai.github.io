@@ -78,14 +78,14 @@ My research interests lie in **AI for Software Engineering (AI4SE)** and **Softw
 
 ## <span class="anchor" id="-software-security"></span><img src="images/icons/software-security.svg" class="section-icon"/>Software Security
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--cornflower">Under Review</div><img src='images/projects/prismvul.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--cornflower">arXiv:2612.00291</div><img src='images/projects/prismvul.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[An Empirical Study of Vulnerability Localization with Third-Party Reports](#)
+[An Empirical Study of Vulnerability Localization with Third-Party Reports](https://arxiv.org/abs/2612.00291)
 
 **Mingsheng Cai**, Joanna C. S. Santos, Adriana Sejfia
 
-[Code](#) | [Data](#)
+[Code](https://github.com/mingscai/PrismVul) | [Data](https://github.com/mingscai/PrismVul)
 - PrismVul: 6,851 vulnerability entries from 831 OSS projects in 11 languages, linking sanitized third-party reports to vulnerable functions.
 
 - Compares statistical, ML, code retrieval, and LLM-agent localization in within- and cross-project settings.
