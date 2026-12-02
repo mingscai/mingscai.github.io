@@ -25,6 +25,7 @@ My research interests lie in **AI for Software Engineering (AI4SE)** and **Softw
 
 <div id="news-container" style="position: relative; overflow: hidden; max-height: 175px; transition: max-height 0.5s ease;">
 <div id="news-list" markdown="1">
+- *Dec 2026*: One paper was accepted to <img src="images/logos/saner-logo.svg" width="20"/> SANER 2027.
 - *Feb 2026*: Glad to present our ECG medical foundation model at the Edinburgh Future Institute.
 - *Aug 2025*: One paper was accepted to <img src="images/logos/acl-logo.svg" width="20"/> EMNLP 2025.
 - *Jul 2025*: Thrilled to receive the Best Paper Award at the FMSD workshop at <img src="images/logos/icml-logo.svg" width="20"/> ICML 2025.
@@ -78,7 +79,7 @@ My research interests lie in **AI for Software Engineering (AI4SE)** and **Softw
 
 ## <span class="anchor" id="-software-security"></span><img src="images/icons/software-security.svg" class="section-icon"/>Software Security
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--cornflower">arXiv:2612.00291</div><img src='images/projects/prismvul.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge badge--terracotta">SANER 2027</div><img src='images/projects/prismvul.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [An Empirical Study of Vulnerability Localization with Third-Party Reports](https://arxiv.org/abs/2612.00291)
@@ -183,7 +184,7 @@ Liang Cheng<sup>*</sup>, **Mingsheng Cai**<sup>*</sup>, Jiuming Jiang, Luo Mai
 - *Feb 2022 - Jun 2022*, Teaching Assistant, B1B061060 - Discrete Mathematics, Beihang University, Beijing, China.
 
 # <span class="anchor" id="-academic-service"></span><img src="images/icons/academic-service.svg" class="section-icon"/>Academic Service
-- *Sep 2026*, Reviewer, IEEE Transactions on Multimedia.
+- *Sep 2026 - Nov 2026*, Reviewer, IEEE Transactions on Multimedia.
 - *Aug 2026*, Reviewer, EMNLP Workshop for Research on Agent Language Models.
 - *Jul 2026*, Reviewer, Conference on Neural Information Processing Systems.
 - *Jun 2026*, Reviewer, IEEE Transactions on Medical Imaging.
